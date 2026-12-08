@@ -96,7 +96,8 @@ nav ul{
     margin: 1.5rem;
     overflow: hidden;
     width: 30rem;
-    height: 22rem;
+    /*Modificamos de 22rem a 24rem para 1044px*/
+    height: 24rem;
 }
 
 .tarjeta h6{
@@ -236,8 +237,8 @@ nav ul{
     100% { margin-left: -300%; }
 }
 
-/*media query*/
-@media(max-width: 768px){
+/*media query cambiamos de 768 a 1024px*/
+@media(max-width: 1024px){
     .navi-ul{
         position: fixed;
         left: -100%;
