@@ -319,7 +319,12 @@ nav ul{
         width: 95%;
     }
     .carrusel-imagenes{
-         width: 100%;  
+         /*width: 100%;  */
+         width: 400%;
+    }
+    .carrusel-imagenes img {
+        width: 25%;
+        min-height: 100%;        
     }
 
 }
