@@ -440,6 +440,34 @@
     </div>
     <span>Pulse <strong>"Run JUnit Test"</strong> para ejecutar código test</span>
     <button class="btn btn-success mt-1 boton-shape" id="runJUnit" onclick="ejecutarJUnit()"> <i class="bi bi-play-fill"></i> Run JUnit Test </button>
+    <button class="btn btn-info mt-1 boton-modal" data-bs-toggle="modal" data-bs-target="#ayuda-junit" id="AyudaJUnit"> ¿Qué es JUnit? <i class="bi bi-question-circle"></i> </button>
+    <div class="modal fade"
+     id="ayuda-junit"
+     tabindex="-1"
+     aria-hidden="true"
+     aria-labelledby="label-modal-1"
+     data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><u>¿Qué es JUnit?</u></h5>
+                    <button class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>JUnit es un framework de código abierto para escribir y ejecutar pruebas unitarias automatizadas y repetibles en Java
+                         (y otros lenguajes de la JVM(Java Virtual Machine), como Kotlin o Groovy).</p>
+                    <p>Se usa para no hacer las pruebas de nuestro código de la manera tradicional (usando una clase con un método main 
+                        creando los objetos e imprimiendo con println).</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Aceptar</button>
+                </div>
+            </div>
+            
+            
+        </div>
+
+    </div>
     <div class="contenedorJUnit">
         <div class="cabeceraUnit" id="cabeceraUnit">
             <span>Jupiter JUnit 5</span>        

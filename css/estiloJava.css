@@ -432,6 +432,17 @@ legend{
                 inset 1px 1px 0 #3aa875,
                 inset -.5px -1px 0 #12643e;
 }
+.boton-modal{
+    box-shadow: 4px 4px 4px rgba(80, 60, 40, 0.40),
+                inset 2px 2px 0 #0a2cb4,
+                inset -2px -2px 0 #0d2ba1;
+}
+.boton-modal:active{
+    transform: scale(.9);
+    box-shadow: 3px 3px 3px rgba(80, 60, 40, 0.40),
+                inset 1px 1px 0 #0a2cb4,
+                inset -.5px -1px 0 #0d2ba1;
+}
 #panelError{
     display: none;
     margin: 10px auto;
